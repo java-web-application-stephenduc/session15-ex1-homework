@@ -1,0 +1,7 @@
+---- PHẦN 1 ----
+
+- Có 2 sai sót trong cách đặt tên hàm findByCategoryAndPriceLessThan so với quy tắc nghiệp vụ:
+
+1. Điều kiện giá: dùng LessThan khiến các sản phẩm có giá đúng bằng mức giá nhập (ví dụ 10.000.000 VNĐ) không được trả về, trong khi yêu cầu nghiệp vụ là “nhỏ hơn hoặc bằng”.
+
+2. Điều kiện tồn kho: hàm hiện tại không kiểm tra stockQuantity > 0, dẫn đến việc các sản phẩm đã hết hàng vẫn xuất hiện trong kết quả.
